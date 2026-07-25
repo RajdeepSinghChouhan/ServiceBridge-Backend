@@ -18,7 +18,8 @@ public class CorsConfig {
                 registry
                     .addMapping("/**")
                     .allowedOrigins(
-                        "http://localhost:8080"
+                        "http://localhost:8080",
+                        "https://service-bridge-frontend.vercel.app/"
                     )
                     .allowedMethods(
                         "GET",
